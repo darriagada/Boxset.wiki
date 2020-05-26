@@ -4,4 +4,4 @@ Inside the **Hook folder** you can find the base shape and lighting effects. You
 ![Plastic hook](https://github.com/darriagada/Boxset/blob/master/docs/img/03hook.png)
 
 ## Disable the feature
-Simply, toggle the **visibility** of the layer inside the Hanging hook group folder.
+Simply, toggle the **visibility** of the Hook folder.
