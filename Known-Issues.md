@@ -1,4 +1,4 @@
-You may encounter little quirks while working with these mockups. Here's the list of the ones that I know. If you find something else, feel free to open an issue and describe your problem.
+You may encounter little quirks while working with these mockups. Here's the list of the ones that I'm aware of. If you find something else, feel free to open an issue and describe your problem.
 
 ## Known issues
 
