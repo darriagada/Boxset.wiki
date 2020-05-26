@@ -1,3 +1,5 @@
+![Screenshot](https://github.com/darriagada/Boxset/blob/master/docs/img/intro.png)
+
 Welcome to the Boxset wiki!
 
 Here you can find essential resources to make the best use out of this mockup.
