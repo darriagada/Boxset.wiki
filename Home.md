@@ -1,10 +1,9 @@
 Welcome to the Boxset wiki!
 
-Here you can find essential resources on how to make the best use out of this mockup.
+Here you can find essential resources to make the best use out of this mockup.
 
-The first thing I recommend is getting to know to each face dimensions before placing your own artworks.
-Next, you you can find more information on how to tweak certain details such as shading, plastic wrap, etc.
+The first thing I recommend is getting to [know the dimensions](https://github.com/darriagada/Boxset/wiki/Dimensions) before placing your own artworks to avoid cropping or distorted images. Next thing, you can find how to tweak certain details such as [shading](https://github.com/darriagada/Boxset/wiki/Shading), [plastic wrap](https://github.com/darriagada/Boxset/wiki/Plastic-wrap), etc.
 
-Also, you can find a list with the known issues in case you encounter something odd. You can always open an issue in case something weird happens while working with these mockups and I'll do my best to help you out.
+And last, you can find a list with the [known issues and limitations](https://github.com/darriagada/Boxset/wiki/Known-Issues). You can always open an issue in case something breaks and I'll do my best to help you out.
 
 Have fun!
