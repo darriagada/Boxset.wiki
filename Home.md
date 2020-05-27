@@ -1,4 +1,4 @@
-![Screenshot](https://github.com/darriagada/Boxset/blob/master/docs/img/intro.png)
+![Screenshot](https://github.com/darriagada/Boxset/blob/alpha/docs/img/intro.png)
 
 Welcome to the Boxset wiki!
 
