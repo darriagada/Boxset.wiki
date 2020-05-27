@@ -1,5 +1,5 @@
 ## Changing it's intensity
-Every face has a custom shading that you can fine-tune:
+Every face has a custom shading that you can fine-tune inside the **Box folder**:
 * Front
 * Side
 * Bottom (or Top)
