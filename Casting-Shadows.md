@@ -5,7 +5,7 @@ Some mockups have multiple casting shadows:
 
 To choose one, just toggle the **layer visibility** 👁 of the shadow you want, inside the **Drop Shadow folder**.
 
-![Casting shadows](https://github.com/darriagada/Boxset/blob/master/docs/img/02castshad.png)
+![Casting shadows](https://github.com/darriagada/Boxset/blob/alpha/docs/img/02castshad.png)
 
 ## Disable casting shadows
 Just disable or toggle the layer visibility of all shadows.
