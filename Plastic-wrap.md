@@ -12,7 +12,7 @@ To modify, open the desired face. Inside, you’ll find **Texture layer**. Play 
 
 Also inside, you'll find an Exposure effect and a border layer. The exposure controls the **ammount of contrast** for the whole texture. The more contrast, more light bleeds into the texture.
 
-![Changing the exposure intensity](https://github.com/darriagada/Boxset/blob/master/docs/img/expo_wrap.gif)
+![Changing the exposure intensity](https://github.com/darriagada/Boxset/blob/master/docs/img/wrapexpo.gif)
 
 ## Disabling the effect
 If you want to disable the effect completly, just toggle the **visibility** of the Plastic wrap folder.
